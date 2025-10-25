@@ -1,0 +1,16 @@
+names:
+- aadhaar number
+- address
+- dob
+- gender
+- name
+nc: 5
+roboflow:
+  license: CC BY 4.0
+  project: kycdoc
+  url: https://universe.roboflow.com/document-masking/kycdoc/dataset/4
+  version: 4
+  workspace: document-masking
+test: ../test/images
+train: ../train/images
+val: ../valid/images
